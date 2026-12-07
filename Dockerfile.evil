@@ -1,4 +1,4 @@
-FROM alpine:latest
+FROM alpine:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 LABEL "org.opencontainers.image.source"="https://github.com/pagopa/example-bad-repo-packages"
 LABEL "maintainer"="https://pagopa.it"
